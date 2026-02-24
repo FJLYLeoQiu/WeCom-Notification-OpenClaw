@@ -1,0 +1,9 @@
+{
+  "id": "wecom-notification",
+  "channels": ["wecom-notification"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

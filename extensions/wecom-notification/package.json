@@ -1,0 +1,15 @@
+{
+  "name": "@openclaw/wecom-notification",
+  "version": "2026.2.24",
+  "private": true,
+  "description": "OpenClaw WeCom (Enterprise WeChat) notification plugin",
+  "type": "module",
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
