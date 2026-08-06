@@ -46,7 +46,7 @@ IP白名单: xx.xx.xx.xx
 
 ```
 ✅ Sent via WeCom Notification.
-   Message ID: cgT-8_6jBd9XftD4PxPp...
+   Message ID: cgT-8_xxxcxxxxxxx ...
    toUser: @all
 ```
 
