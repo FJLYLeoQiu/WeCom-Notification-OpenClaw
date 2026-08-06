@@ -75,8 +75,8 @@ OpenClaw Gateway
 
 | 字段 | 说明 | 示例值 |
 |------|------|--------|
-| `corpId` | 企业 ID，在企业微信管理后台「我的企业」页面查看 | `ww58ed12586301e63e` |
-| `secret` | 应用 Secret，在「应用管理 → 应用详情」查看 | `evYwlGm...` |
+| `corpId` | 企业 ID，在企业微信管理后台「我的企业」页面查看 | `wwxxxxxxccccccccccxxxxe` |
+| `secret` | 应用 Secret，在「应用管理 → 应用详情」查看 | `evxxxxxxxccccxc...` |
 | `agentId` | 应用 AgentID，在「应用管理 → 应用详情」查看 | `1000002` |
 | `toUser` | 接收人；`@all` 表示全部可见成员，多人用 `\|` 分隔 | `zhangsan\|lisi` 或 `@all` |
 | `enabled` | 是否启用此渠道 | `true` |
@@ -106,7 +106,7 @@ OpenClaw Gateway
 2. 添加你的服务器 IP 地址
 
 > ⚠️ **如果服务在云端（如 AWS/阿里云），则需添加实例的弹性公网 IP（EIP）。**
-> 例如：本项目使用的 IP 为 `54.153.92.22`
+> 例如：本项目使用的 IP 为 `xx.xxx.xx.xx`
 
 ### 3. 配置可见范围
 
